@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 모든 연결은 https만 쓴다. 서울시 버스 API(http 전용)는 Vercel 프록시(bus-proxy/)가 대신 부른다. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+</network-security-config>

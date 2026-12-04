@@ -1,0 +1,22 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- 밝은 크림 바탕 + 초록 주색. 시스템 다크 모드와 관계없이 같은 화면을 쓴다. -->
+    <style name="Base.Theme.Nocode" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#4E9E6E</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#E9F2E4</item>
+        <item name="colorOnPrimaryContainer">#1F5C30</item>
+        <item name="colorSecondary">#4E9E6E</item>
+        <item name="colorSecondaryContainer">#E9F2E4</item>
+        <item name="colorOnSecondaryContainer">#1F5C30</item>
+        <item name="colorTertiary">#FFC42F</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#2B2E24</item>
+        <item name="colorOnSurfaceVariant">#7A7E70</item>
+        <item name="colorOutline">#E3E3E3</item>
+        <item name="android:colorBackground">#F8F6EF</item>
+        <item name="android:colorAccent">#4E9E6E</item>
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+
+    <style name="Theme.Nocode" parent="Base.Theme.Nocode" />
+</resources>

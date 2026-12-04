@@ -1,0 +1,4 @@
+# build-data.mjs가 만드는 배포용 데이터(원본 공공데이터에서 다시 만들 수 있다)
+public/data/
+.firebase/
+firebase-debug.log
